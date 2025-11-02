@@ -1,0 +1,27 @@
+﻿@using (Html.BeginForm("TimKiemNangCao", "Home", FormMethod.Post))
+{
+
+    <div>
+        <input type="radio" name="price" value="0" id="0" />
+        <label for="0">0-60000 VNĐ</label>
+    </div>
+    <div>
+        <input type="radio" name="price" value="1" id="1" />
+        <label for="1">60000-12000 VNĐ</label>
+    </div>
+    <div>
+        <input type="radio" name="price" value="2" id="2" />
+        <label for="2">Trên 120000 VNĐ</label>
+    </div>
+    <div>
+        @Html.DropDownList("Chude", ViewBag.ListChuDe as SelectList,new {@class="form-select"})
+    </div>
+    <div>
+        @Html.DropDownList("NhaXB", ViewBag.ListNXB as SelectList, new { @class = "form-select" })
+    </div>
+    <div>
+        <button class="btn btn-primary" type="submit">Tìm</button>
+    </div>
+
+
+}

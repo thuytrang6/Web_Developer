@@ -1,0 +1,78 @@
+﻿@model ThuyTrang_B9.Models.Cart
+<h2 class="mb-4">Giỏ hàng của bạn</h2>
+<div class="row">
+    <div class="col-lg-8">
+        <div class="card shadow-sm mb-4">
+            <div class="card-body">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr class="table-light">
+                            <th scope="col">Sản phẩm</th>
+                            <th scope="col" class="text-center">Giá</th>
+                            <th scope="col" class="text-center">Số lượng</th>
+                            <th scope="col" class="text-end">Tổng cộng</th>
+                            <th scope="col" class="text-center">Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var i in Model.list)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center">
+                                        <img src="@Url.Content("~/Content/Images/"+i.Anh)" class="me-3" alt="@i.TenSP" width="50">
+                                        <span class="fw-bold">@i.TenSP</span>
+                                    </div>
+                                </td>
+                                <td class="text-center">@i.Gia.ToString("N0") VNĐ</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("UpdateSl", "Cart", new {id=i.MaSP,type=0})" class="btn btn-sm btn-outline-danger"
+                                       style="padding: 5px 15px; margin: 5px;">-</a>
+                                    <b>@i.SoLuong</b>
+                                    <a href="@Url.Action("UpdateSl", "Cart", new {id=i.MaSP,type=1})" class="btn btn-sm btn-outline-success"
+                                       style="padding: 5px 15px; margin: 5px;">+</a>
+                                </td>
+                                <td class="text-end fw-bold">@i.ThanhTien.ToString("N0") VNĐ</td>
+                                <td class="text-center">
+                                    <a href="@Url.Action("Xoa", "Cart", new {id=i.MaSP})" class="btn btn-sm btn-outline-danger">Xóa</a>
+                                </td>
+                            </tr>
+                        }
+
+                       
+                    </tbody>
+                </table>
+                <div class="d-flex justify-content-between align-items-center mt-3">
+                    <a href="index.html" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-left"></i> Tiếp tục mua sắm
+                    </a>
+                    <button class="btn btn-outline-primary">Cập nhật Giỏ hàng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="card shadow-sm">
+            <div class="card-header bg-primary text-white fw-bold">
+                Tóm tắt đơn hàng
+            </div>
+            <div class="card-body">
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Tổng tiền hàng:</span>
+                    <span class="fw-bold">@Model.TongThanhTien().ToString("N0") VNĐ</span>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                    <span>Phí vận chuyển:</span>
+                    <span class="fw-bold">0 VNĐ</span>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between mb-3 text-danger fs-5">
+                    <span class="fw-bold">TỔNG THANH TOÁN:</span>
+                    <span class="fw-bold">@Model.TongThanhTien().ToString("N0") VNĐ</span>
+                </div>
+                <a href="@Url.Action("ThanhToan","Cart")" class="btn btn-success w-100 btn-lg"> Thanh toán</a>
+            </div>
+        </div>
+    </div>
+</div>

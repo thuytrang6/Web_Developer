@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="5347b674c0044c97833685634765173a" Name="Diagram1" ZoomLevel="63">
+        <EntityTypeShape EntityType="QLSachModel.tblChiTietHoaDon" Width="1.5" PointX="5.25" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblHinhAnh" Width="1.5" PointX="5.25" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblHoaDon" Width="1.5" PointX="3" PointY="11.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblKhachHang" Width="1.5" PointX="1.5" PointY="8" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblLoaiSach" Width="1.5" PointX="0.75" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblNhanVien" Width="1.5" PointX="0.75" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblNXB" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblSach" Width="1.5" PointX="3" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblTinhTrang" Width="1.5" PointX="0.75" PointY="18.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="QLSachModel.tblVaiTro" Width="1.5" PointX="1.5" PointY="15.875" IsExpanded="true" />
+        <AssociationConnector Association="QLSachModel.FK__tblChiTie__MaSac__29572725" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblChiTiet__MaHD__286302EC" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblHinhAn__MaSac__182C9B23" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblHoaDon__MaKH__239E4DCF" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblHoaDon__MaNV__24927208" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblHoaDon__TinhT__25869641" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblSach__LoaiSac__145C0A3F" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblNhanVi__VaiTr__1ED998B2" ManuallyRouted="false" />
+        <AssociationConnector Association="QLSachModel.FK__tblSach__NXB__15502E78" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

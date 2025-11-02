@@ -1,0 +1,8 @@
+﻿@model List<ThuyTrang_B9.Models.tblNXB>
+<ul class="list-group">
+    @foreach(var i in Model)
+            {
+                <li class="list-group-item"><a href="@Url.Action("TimKiemTheoNXB","Home",new {id = i.MaNXB})" class="text-decoration-none">@i.TenNXB</a></li>
+            }
+
+</ul>

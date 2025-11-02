@@ -1,0 +1,18 @@
+﻿@model List < ThuyTrang_B9.Models.tblSach>
+<h4 class="mb-3">Sản phẩm nổi bật</h4>
+<div class="row">
+    <!-- Card 1 -->
+    @foreach (var i in Model)
+    {
+        <div class="col-md-3 mb-4">
+            <div class="card h-100 shadow-sm">
+                <img src="@Url.Content("~/Content/Images/"+i.AnhBia)" class="card-img-top" alt="@i.TenSach">
+                <div class="card-body text-center">
+                    <h6 class="card-title">@i.TenSach</h6>
+                    <p class="text-danger fw-bold">@i.GiaBan.Value.ToString("N0") VNĐ</p>
+                    <a href="@Url.Action("Details","Home",new {id = i.MaSach})" class="btn btn-sm btn-outline-primary">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    }
+</div>

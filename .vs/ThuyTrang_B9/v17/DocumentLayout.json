@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|c:\\users\\pc\\onedrive\\documents\\l\u1EADp tr\u00ECnh web\\thuytrang_b9\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\cart\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\shared\\_chude.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\shared\\_chude.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\LTW10_Bai10_NguyenThiThuyTrang\\BaiOnTap2\\Layout\\Login.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\shared\\_nhaxuatban.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\shared\\_nhaxuatban.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\shared\\_timkiemnangcao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\shared\\_timkiemnangcao.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\home\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\models\\tblkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:models\\tblkhachhang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\views\\home\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:views\\home\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\models\\tblnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA634FD7-D6CE-4298-AD03-AFCCE5D63DDC}|ThuyTrang_B9.csproj|solutionrelative:models\\tblnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Bai9\\Layout.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAowJEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:28:12.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAIwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:00:00.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:41:08.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\User\\Login.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T06:00:21.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.html",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\LTW10_Bai10_NguyenThiThuyTrang\\BaiOnTap2\\Layout\\Login.html",
+              "RelativeDocumentMoniker": "..\\LTW10_Bai10_NguyenThiThuyTrang\\BaiOnTap2\\Layout\\Login.html",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\LTW10_Bai10_NguyenThiThuyTrang\\BaiOnTap2\\Layout\\Login.html",
+              "RelativeToolTip": "..\\LTW10_Bai10_NguyenThiThuyTrang\\BaiOnTap2\\Layout\\Login.html",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-11-02T06:00:31.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwEgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:44:17.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T06:28:28.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:42:43.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAADwvz0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T06:45:35.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T07:32:02.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\OrderSuccess.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Cart\\OrderSuccess.cshtml",
+              "RelativeToolTip": "Views\\Cart\\OrderSuccess.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T09:33:37.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T07:03:38.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Logout.cshtml",
+              "RelativeToolTip": "Views\\Home\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T00:26:42.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "tblNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\tblNhanVien.cs",
+              "RelativeDocumentMoniker": "Models\\tblNhanVien.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\tblNhanVien.cs",
+              "RelativeToolTip": "Models\\tblNhanVien.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T00:39:30.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_ChuDe.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_ChuDe.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_ChuDe.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_ChuDe.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_ChuDe.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:45:09.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "tblKhachHang.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\tblKhachHang.cs",
+              "RelativeDocumentMoniker": "Models\\tblKhachHang.cs",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Models\\tblKhachHang.cs",
+              "RelativeToolTip": "Models\\tblKhachHang.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T00:53:26.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_NhaXuatBan.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_NhaXuatBan.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_NhaXuatBan.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_NhaXuatBan.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_NhaXuatBan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T06:56:55.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_TimKiemNangCao.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_TimKiemNangCao.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_TimKiemNangCao.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Shared\\_TimKiemNangCao.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_TimKiemNangCao.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T09:06:32.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Register.cshtml",
+              "ToolTip": "C:\\Users\\PC\\OneDrive\\Documents\\L\u1EADp tr\u00ECnh web\\ThuyTrang_B9\\Views\\Home\\Register.cshtml",
+              "RelativeToolTip": "Views\\Home\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-01T00:30:06.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Layout.html",
+              "DocumentMoniker": "E:\\Bai9\\Layout.html",
+              "ToolTip": "E:\\Bai9\\Layout.html",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAJIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-26T06:40:56.591Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

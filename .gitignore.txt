@@ -1,0 +1,20 @@
+# Visual Studio cache folders
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.vspscc
+*.vssscc
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Others
+*.log
+*.tlog
+*.vsidx
+*.vscode/
